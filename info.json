@@ -1,0 +1,19 @@
+{
+    "name": "weapon-quick-switch",
+    "version": "0.1.0",
+    "title": "Weapon Quick Switch",
+    "author": "FiveYellowMice",
+    "factorio_version": "2.0",
+    "homepage": "https://github.com/FiveYellowMice/factorio-weapon-quick-switch",
+    "dependencies": [
+        "base >= 2.0"
+    ],
+    "package": {
+        "ignore": [
+            "README.md",
+            "**/*.xcf",
+            "graphics/screenshots/**",
+            "graphics/icons/generate-overlay-number-icons.sh"
+        ]
+    }
+}
